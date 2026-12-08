@@ -1,3 +1,30 @@
+#question 
+"""Problem statement
+You are given data about students' study hours and their corresponding exam marks.
+
+Your task is to build a Linear Regression model that predicts marks based on study hours.
+Dataset
+Study hours	Marks
+1	25
+2	35
+3	50
+4	60
+5	75
+6	85
+7	95
+
+Requirements
+Complete the following steps:
+- [ ] Import Pandas and LinearRegression.
+- [ ] Create a DataFrame using the dataset.
+- [ ] Separate independent variable X and dependent variable y.
+- [ ] Create a Linear Regression model.
+- [ ] Train the model using fit().
+- [ ] Display the model's weight and bias.
+- [ ] Predict marks for a student who studies 8 hours.
+- [ ] Calculate Mean Squared Error (MSE).
+- [ ] Print all results."""
+
 #Libraries 
 import pandas as pd
 from sklearn.linear_model import LinearRegression
