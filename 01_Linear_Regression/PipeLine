@@ -29,3 +29,7 @@ pipeline = Pipeline([
 pipeline.fit(x_train,y_train)
 y_predict = pipeline.predict(x_test)
 print(y_predict)
+print("Scaler Mean:", pipeline.named_steps["scaler"].mean_)
+print("Scaler Scale:", pipeline.named_steps["scaler"].scale_)
+print("Model Coefficients:", pipeline.named_steps["regressor"].coef_)
+print("Model Intercept:", pipeline.named_steps["regressor"].intercept_)
