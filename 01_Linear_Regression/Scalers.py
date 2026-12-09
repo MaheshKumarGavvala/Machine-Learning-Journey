@@ -27,9 +27,9 @@ data = {
     "Previous_Marks": [200, 400, 600, 800, 1000]
 }
 df = pd.DataFrame(data)
-scaler = StandardScaler().fit_transform(df)
+scaler = StandardScaler().fit_transform(df) #[0 as average, 1 as standard deviation so values lies betweeen -1 and 1]
 print(f"Original DataFrame:\n{df}\nscaled values:\n{scaler}")
-minmax_scaler = MinMaxScaler().fit_transform(df)
+minmax_scaler = MinMaxScaler().fit_transform(df) # [ 0 as minimum, 1 as maximum so values lies betweeen 0 and 1]
 print(f"MinMax Scaled values:\n{minmax_scaler}")
-robust_scaler = RobustScaler().fit_transform(df)
+robust_scaler = RobustScaler().fit_transform(df) #[ignore outliers and scale the data between -1 and 1]
 print(f"Robust Scaled values:\n{robust_scaler}")
